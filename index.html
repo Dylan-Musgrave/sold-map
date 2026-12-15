@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>Homes I've Sold | Dylan Musgrave</title>
 <meta name="claude:search" content="An interactive map of every property Dylan Musgrave has sold across Nova Scotia, mostly Northern Nova Scotia. Each dot shows the year sold, the property type and the sale price, placed by street and community rather than exact address. Dark map interface with red dots, filters by year and type, and a sales directory, similar to a referral network map.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -316,6 +316,8 @@ apply();draw();
 })();
 </script>
 <style>@media(max-width:640px){.lg .row{flex-wrap:wrap!important;overflow:visible!important;row-gap:6px}.lg button{white-space:nowrap;min-height:28px;padding-top:2px;padding-bottom:2px}}</style>
+<style>html,body{touch-action:pan-x pan-y}</style>
+<script>["gesturestart","gesturechange"].forEach(function(t){document.addEventListener(t,function(e){e.preventDefault()},{passive:false})});</script>
 <script>(function(){function p(){var l=document.querySelector(".lg"),t=document.querySelector(".tr");if(!l||!t)return;t.style.bottom=innerWidth<=640?(Math.ceil(l.getBoundingClientRect().height)+28)+"px":"";}addEventListener("resize",p);addEventListener("load",p);if(window.ResizeObserver){var l=document.querySelector(".lg");if(l)new ResizeObserver(p).observe(l);}p();})();</script>
 </body>
 </html>
