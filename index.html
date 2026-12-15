@@ -315,5 +315,6 @@ const ro=new ResizeObserver(()=>{vb=fit(vb);draw()});ro.observe(svg);
 apply();draw();
 })();
 </script>
+<script>(function(){function p(){var l=document.querySelector(".lg"),t=document.querySelector(".tr");if(!l||!t)return;t.style.bottom=innerWidth<=640?(Math.ceil(l.getBoundingClientRect().height)+28)+"px":"";}addEventListener("resize",p);addEventListener("load",p);if(window.ResizeObserver){var l=document.querySelector(".lg");if(l)new ResizeObserver(p).observe(l);}p();})();</script>
 </body>
 </html>
