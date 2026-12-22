@@ -98,6 +98,7 @@ header{position:fixed;inset:0 0 auto;height:72px;z-index:5;display:flex;align-it
 .tag i{width:10px;height:10px;border-radius:50%;border:2px solid #fff}
 .card h2{margin:0 0 2px;font-size:28px;line-height:1.1;font-weight:800}
 .card .st{color:var(--blue);font-weight:700;font-size:15.5px}
+.card h2.hbn{font-size:22px}.card .st.hbb{font-size:22.5px;line-height:1.15;font-weight:800;margin-bottom:4px}
 .card .loc{color:var(--mute);font-size:13.5px;margin-bottom:12px}
 .card dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:0;font-size:14px}
 .card dt{color:var(--mute);font-weight:600}.card dd{margin:0;font-weight:600}
@@ -301,7 +302,7 @@ function show(s){
 }
 function showHome(){
   SALES.forEach(x=>x.el.classList.remove('sel'));DL.dhi.setAttribute('d','');
-  cb.innerHTML=`<div class="tag">★ HOME BASE</div><h2>Dylan Musgrave</h2><div class="st">RE/MAX Fairlane Realty</div><div class="loc">Truro, Nova Scotia. Serving Colchester, Pictou and Cumberland counties</div>
+  cb.innerHTML=`<div class="tag">★ HOME BASE</div><h2 class="hbn">Dylan Musgrave</h2><div class="st hbb">RE/MAX Fairlane Realty</div><div class="loc">Truro, Nova Scotia. Serving Colchester, Pictou and Cumberland counties</div>
   <dl><dt>Phone</dt><dd>902-957-7355</dd><dt>Email</dt><dd>DylanMusgrave@Remax.net</dd><dt>Website</dt><dd><a href="https://dylanmusgrave.ca" style="color:var(--blue)">DylanMusgrave.ca</a></dd></dl>
   <div class="note">Buying or selling? Let's talk about what your home could do.</div>`;
   card.classList.add('on');
